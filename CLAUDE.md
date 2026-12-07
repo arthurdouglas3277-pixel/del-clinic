@@ -22,6 +22,7 @@ index.html (home com as seções 01–14 do briefing), profissionais.html, cuida
 - Produtos: fotos e descrições reais da linha de skincare.
 - Depoimentos: só textos reais e autorizados. Nunca inventar.
 - Blog: os artigos são só títulos de exemplo ("Em breve").
+- Prévia no GitHub Pages com noindex (meta robots em cada página e robots.txt). Ao ir para o domínio oficial, remover o noindex.
 - Domínio: quando existir, colocar `<link rel="canonical">`, `og:url` e criar o sitemap.xml.
 - Confirmar com a cliente os serviços disponíveis antes de publicar.
 

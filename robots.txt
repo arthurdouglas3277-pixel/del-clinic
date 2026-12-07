@@ -1,2 +1,3 @@
 User-agent: *
-Allow: /
+Disallow: /
+# PRÉVIA: trocar por "Allow: /" ao publicar no domínio oficial
